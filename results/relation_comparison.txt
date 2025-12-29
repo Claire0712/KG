@@ -1,0 +1,671 @@
+========================================================================================================================
+知识图谱关系类型综合分析报告
+========================================================================================================================
+
+一、基本统计对比
+------------------------------------------------------------------------------------------------------------------------
+特征                                       data.json (p值)                 relation.json (relation)      
+------------------------------------------------------------------------------------------------------------------------
+三元组总数                                    112646                         9525                          
+不同关系类型数量                                 532                            23                            
+最常见关系                                    owl#sameAs                     isCommonlyMadeOf              
+最常见关系出现次数                                45426                          1672                          
+关系多样性 (类型数/总数)                           0.004723                       0.002415                      
+========================================================================================================================
+
+二、data.json - 所有谓词(Predicate)统计
+========================================================================================================================
+排名     出现次数         频率           百分比          谓词URI
+------------------------------------------------------------------------------------------------------------------------
+1      45426        0.403263     40.33      % http://www.w3.org/2002/07/owl#sameAs
+2      27963        0.248238     24.82      % http://dbpedia.org/ontology/wikiPageWikiLink
+3      15062        0.133711     13.37      % http://www.w3.org/2000/01/rdf-schema#label
+4      4855         0.043100     4.31       % http://dbpedia.org/property/wikiPageUsesTemplate
+5      2571         0.022824     2.28       % http://purl.org/dc/terms/subject
+6      2279         0.020232     2.02       % http://dbpedia.org/ontology/description
+7      1739         0.015438     1.54       % http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+8      1262         0.011203     1.12       % http://dbpedia.org/ontology/wikiPageExternalLink
+9      904          0.008025     0.80       % http://dbpedia.org/ontology/wikiPageRedirects
+10     464          0.004119     0.41       % http://xmlns.com/foaf/0.1/depiction
+11     412          0.003657     0.37       % http://www.w3.org/ns/prov#wasDerivedFrom
+12     412          0.003657     0.37       % http://xmlns.com/foaf/0.1/isPrimaryTopicOf
+13     402          0.003569     0.36       % http://xmlns.com/foaf/0.1/primaryTopic
+14     377          0.003347     0.33       % http://dbpedia.org/property/title
+15     316          0.002805     0.28       % http://dbpedia.org/property/starring
+16     270          0.002397     0.24       % http://dbpedia.org/property/artist
+17     249          0.002210     0.22       % http://dbpedia.org/property/genre
+18     228          0.002024     0.20       % http://dbpedia.org/property/writer
+19     216          0.001918     0.19       % http://dbpedia.org/ontology/genre
+20     205          0.001820     0.18       % http://dbpedia.org/ontology/thumbnail
+21     199          0.001767     0.18       % http://dbpedia.org/property/name
+22     198          0.001758     0.18       % http://xmlns.com/foaf/0.1/name
+23     195          0.001731     0.17       % http://purl.org/linguistics/gold/hypernym
+24     188          0.001669     0.17       % http://dbpedia.org/ontology/artist
+25     173          0.001536     0.15       % http://dbpedia.org/property/producer
+26     172          0.001527     0.15       % http://dbpedia.org/ontology/starring
+27     154          0.001367     0.14       % http://dbpedia.org/property/length
+28     150          0.001332     0.13       % http://dbpedia.org/property/label
+29     123          0.001092     0.11       % http://dbpedia.org/ontology/recordLabel
+30     119          0.001056     0.11       % http://dbpedia.org/ontology/writer
+31     117          0.001039     0.10       % http://dbpedia.org/property/caption
+32     101          0.000897     0.09       % http://dbpedia.org/ontology/Work/runtime
+33     101          0.000897     0.09       % http://dbpedia.org/ontology/runtime
+34     95           0.000843     0.08       % http://dbpedia.org/ontology/producer
+35     90           0.000799     0.08       % http://dbpedia.org/ontology/wikiPageDisambiguates
+36     84           0.000746     0.07       % http://xmlns.com/foaf/0.1/homepage
+37     80           0.000710     0.07       % http://dbpedia.org/ontology/associatedBand
+38     80           0.000710     0.07       % http://dbpedia.org/ontology/associatedMusicalArtist
+39     78           0.000692     0.07       % http://dbpedia.org/property/ethnicity
+40     78           0.000692     0.07       % http://dbpedia.org/property/extra
+41     72           0.000639     0.06       % http://dbpedia.org/property/director
+42     71           0.000630     0.06       % http://dbpedia.org/property/country
+43     70           0.000621     0.06       % http://www.w3.org/2000/01/rdf-schema#seeAlso
+44     69           0.000613     0.06       % http://dbpedia.org/property/released
+45     68           0.000604     0.06       % http://dbpedia.org/property/currentMembers
+46     67           0.000595     0.06       % http://dbpedia.org/property/nextTitle
+47     66           0.000586     0.06       % http://dbpedia.org/property/type
+48     64           0.000568     0.06       % http://dbpedia.org/property/language
+49     62           0.000550     0.06       % http://dbpedia.org/property/pastMembers
+50     61           0.000542     0.05       % http://dbpedia.org/property/associatedActs
+51     60           0.000533     0.05       % http://dbpedia.org/ontology/strength
+52     59           0.000524     0.05       % http://dbpedia.org/property/prevTitle
+53     57           0.000506     0.05       % http://dbpedia.org/property/distributor
+54     57           0.000506     0.05       % http://dbpedia.org/property/studio
+55     56           0.000497     0.05       % http://dbpedia.org/property/music
+56     55           0.000488     0.05       % http://dbpedia.org/property/runtime
+57     51           0.000453     0.05       % http://dbpedia.org/property/wordnet_type
+58     51           0.000453     0.05       % http://dbpedia.org/property/album
+59     51           0.000453     0.05       % http://dbpedia.org/ontology/hometown
+60     50           0.000444     0.04       % http://dbpedia.org/property/cinematography
+61     50           0.000444     0.04       % http://dbpedia.org/property/strength
+62     47           0.000417     0.04       % http://dbpedia.org/property/editing
+63     46           0.000408     0.04       % http://dbpedia.org/property/recorded
+64     46           0.000408     0.04       % http://dbpedia.org/ontology/subsequentWork
+65     45           0.000399     0.04       % http://dbpedia.org/ontology/previousWork
+66     44           0.000391     0.04       % http://dbpedia.org/ontology/director
+67     44           0.000391     0.04       % http://dbpedia.org/ontology/album
+68     44           0.000391     0.04       % http://dbpedia.org/property/origin
+69     44           0.000391     0.04       % http://dbpedia.org/property/yearsActive
+70     41           0.000364     0.04       % http://dbpedia.org/property/commander
+71     40           0.000355     0.04       % http://dbpedia.org/property/date
+72     40           0.000355     0.04       % http://dbpedia.org/property/region
+73     40           0.000355     0.04       % http://dbpedia.org/ontology/activeYearsStartYear
+74     39           0.000346     0.03       % http://dbpedia.org/property/nextYear
+75     38           0.000337     0.03       % http://dbpedia.org/ontology/battle
+76     36           0.000320     0.03       % http://dbpedia.org/property/casualties
+77     35           0.000311     0.03       % http://dbpedia.org/property/prevYear
+78     33           0.000293     0.03       % http://dbpedia.org/ontology/distributor
+79     33           0.000293     0.03       % http://dbpedia.org/ontology/commander
+80     31           0.000275     0.03       % http://dbpedia.org/property/cover
+81     30           0.000266     0.03       % http://dbpedia.org/property/id
+82     30           0.000266     0.03       % http://dbpedia.org/property/family
+83     30           0.000266     0.03       % http://dbpedia.org/property/chronology
+84     29           0.000257     0.03       % http://dbpedia.org/ontology/releaseDate
+85     28           0.000249     0.02       % http://dbpedia.org/property/accessDate
+86     27           0.000240     0.02       % http://dbpedia.org/property/certyear
+87     27           0.000240     0.02       % http://dbpedia.org/property/bSide
+88     27           0.000240     0.02       % http://dbpedia.org/property/membership
+89     26           0.000231     0.02       % http://dbpedia.org/property/battles
+90     24           0.000213     0.02       % http://dbpedia.org/ontology/musicComposer
+91     23           0.000204     0.02       % http://dbpedia.org/property/occupation
+92     23           0.000204     0.02       % http://dbpedia.org/property/image
+93     23           0.000204     0.02       % http://dbpedia.org/property/award
+94     22           0.000195     0.02       % http://dbpedia.org/property/first
+95     22           0.000195     0.02       % http://dbpedia.org/ontology/bandMember
+96     22           0.000195     0.02       % http://dbpedia.org/ontology/membership
+97     21           0.000186     0.02       % http://dbpedia.org/ontology/activeYearsEndYear
+98     21           0.000186     0.02       % http://dbpedia.org/ontology/causalties
+99     20           0.000178     0.02       % http://www.w3.org/2002/07/owl#differentFrom
+100    20           0.000178     0.02       % http://dbpedia.org/property/screenplay
+101    20           0.000178     0.02       % http://dbpedia.org/ontology/birthPlace
+102    19           0.000169     0.02       % http://dbpedia.org/property/background
+103    19           0.000169     0.02       % http://dbpedia.org/property/portrayer
+104    19           0.000169     0.02       % http://dbpedia.org/property/birthPlace
+105    18           0.000160     0.02       % http://dbpedia.org/ontology/portrayer
+106    18           0.000160     0.02       % http://dbpedia.org/ontology/background
+107    17           0.000151     0.02       % http://schema.org/sameAs
+108    17           0.000151     0.02       % http://dbpedia.org/ontology/firstAppearance
+109    17           0.000151     0.02       % http://dbpedia.org/ontology/recordDate
+110    17           0.000151     0.02       % http://dbpedia.org/property/website
+111    17           0.000151     0.02       % http://dbpedia.org/ontology/formerBandMember
+112    16           0.000142     0.01       % http://dbpedia.org/ontology/language
+113    16           0.000142     0.01       % http://dbpedia.org/property/location
+114    16           0.000142     0.01       % http://dbpedia.org/property/instrument
+115    16           0.000142     0.01       % http://dbpedia.org/property/conflict
+116    15           0.000133     0.01       % http://dbpedia.org/ontology/productionCompany
+117    15           0.000133     0.01       % http://dbpedia.org/property/group
+118    15           0.000133     0.01       % http://dbpedia.org/property/data
+119    15           0.000133     0.01       % http://dbpedia.org/property/relyear
+120    15           0.000133     0.01       % http://dbpedia.org/ontology/combatant
+121    15           0.000133     0.01       % http://dbpedia.org/property/combatant
+122    14           0.000124     0.01       % http://www.georss.org/georss/point
+123    14           0.000124     0.01       % http://www.w3.org/2003/01/geo/wgs84_pos#geometry
+124    14           0.000124     0.01       % http://www.w3.org/2003/01/geo/wgs84_pos#lat
+125    14           0.000124     0.01       % http://www.w3.org/2003/01/geo/wgs84_pos#long
+126    14           0.000124     0.01       % http://dbpedia.org/ontology/date
+127    14           0.000124     0.01       % http://dbpedia.org/ontology/result
+128    14           0.000124     0.01       % http://dbpedia.org/property/place
+129    14           0.000124     0.01       % http://dbpedia.org/property/withdraws
+130    14           0.000124     0.01       % http://dbpedia.org/property/story
+131    13           0.000115     0.01       % http://dbpedia.org/ontology/imdbId
+132    13           0.000115     0.01       % http://dbpedia.org/property/birthDate
+133    13           0.000115     0.01       % http://dbpedia.org/property/note
+134    13           0.000115     0.01       % http://dbpedia.org/property/style
+135    13           0.000115     0.01       % http://dbpedia.org/property/result
+136    12           0.000107     0.01       % http://dbpedia.org/property/nationality
+137    12           0.000107     0.01       % http://dbpedia.org/ontology/birthDate
+138    12           0.000107     0.01       % http://dbpedia.org/ontology/creator
+139    12           0.000107     0.01       % http://dbpedia.org/property/creator
+140    12           0.000107     0.01       % http://dbpedia.org/property/children
+141    12           0.000107     0.01       % http://dbpedia.org/property/rev
+142    12           0.000107     0.01       % http://dbpedia.org/ontology/deathPlace
+143    12           0.000107     0.01       % http://dbpedia.org/ontology/composer
+144    12           0.000107     0.01       % http://dbpedia.org/property/composer
+145    12           0.000107     0.01       % http://dbpedia.org/ontology/product
+146    12           0.000107     0.01       % http://dbpedia.org/ontology/isPartOfMilitaryConflict
+147    12           0.000107     0.01       % http://dbpedia.org/ontology/place
+148    12           0.000107     0.01       % http://dbpedia.org/property/list
+149    12           0.000107     0.01       % http://dbpedia.org/property/listclass
+150    12           0.000107     0.01       % http://dbpedia.org/property/partof
+151    12           0.000107     0.01       % http://dbpedia.org/property/rawName
+152    11           0.000098     0.01       % http://dbpedia.org/ontology/type
+153    11           0.000098     0.01       % http://dbpedia.org/ontology/editing
+154    11           0.000098     0.01       % http://dbpedia.org/ontology/cinematography
+155    11           0.000098     0.01       % http://dbpedia.org/property/imageSize
+156    11           0.000098     0.01       % http://dbpedia.org/ontology/instrument
+157    11           0.000098     0.01       % http://dbpedia.org/property/before
+158    10           0.000089     0.01       % http://dbpedia.org/property/reldate
+159    10           0.000089     0.01       % http://dbpedia.org/property/series
+160    10           0.000089     0.01       % http://dbpedia.org/property/spouse
+161    10           0.000089     0.01       % http://dbpedia.org/property/alias
+162    10           0.000089     0.01       % http://dbpedia.org/property/lbl
+163    10           0.000089     0.01       % http://dbpedia.org/property/deathPlace
+164    10           0.000089     0.01       % http://dbpedia.org/property/leaderName
+165    10           0.000089     0.01       % http://dbpedia.org/property/imageUpright
+166    9            0.000080     0.01       % http://dbpedia.org/property/last
+167    9            0.000080     0.01       % http://dbpedia.org/property/publisher
+168    9            0.000080     0.01       % http://dbpedia.org/property/width
+169    9            0.000080     0.01       % http://dbpedia.org/ontology/knownFor
+170    9            0.000080     0.01       % http://dbpedia.org/property/gender
+171    9            0.000080     0.01       % http://dbpedia.org/ontology/series
+172    9            0.000080     0.01       % http://dbpedia.org/ontology/alias
+173    9            0.000080     0.01       % http://dbpedia.org/property/url
+174    9            0.000080     0.01       % http://dbpedia.org/ontology/recordedIn
+175    9            0.000080     0.01       % http://dbpedia.org/property/predecessor
+176    9            0.000080     0.01       % http://dbpedia.org/ontology/equipment
+177    9            0.000080     0.01       % http://dbpedia.org/property/owner
+178    9            0.000080     0.01       % http://dbpedia.org/property/color
+179    9            0.000080     0.01       % http://dbpedia.org/property/mine
+180    8            0.000071     0.01       % http://dbpedia.org/property/years
+181    8            0.000071     0.01       % http://dbpedia.org/ontology/occupation
+182    8            0.000071     0.01       % http://dbpedia.org/property/deathDate
+183    8            0.000071     0.01       % http://dbpedia.org/property/source
+184    8            0.000071     0.01       % http://dbpedia.org/ontology/relative
+185    8            0.000071     0.01       % http://dbpedia.org/ontology/gross
+186    8            0.000071     0.01       % http://dbpedia.org/property/gross
+187    8            0.000071     0.01       % http://dbpedia.org/property/nosales
+188    8            0.000071     0.01       % http://dbpedia.org/property/streaming
+189    8            0.000071     0.01       % http://dbpedia.org/property/description
+190    8            0.000071     0.01       % http://dbpedia.org/property/filename
+191    8            0.000071     0.01       % http://dbpedia.org/property/successor
+192    8            0.000071     0.01       % http://dbpedia.org/ontology/headquarter
+193    8            0.000071     0.01       % http://dbpedia.org/property/headquarters
+194    8            0.000071     0.01       % http://dbpedia.org/property/purpose
+195    8            0.000071     0.01       % http://dbpedia.org/property/alongside
+196    8            0.000071     0.01       % http://dbpedia.org/property/competitions
+197    8            0.000071     0.01       % http://dbpedia.org/property/debuts
+198    8            0.000071     0.01       % http://dbpedia.org/property/value
+199    7            0.000062     0.01       % http://dbpedia.org/property/budget
+200    7            0.000062     0.01       % http://dbpedia.org/property/othernames
+201    7            0.000062     0.01       % http://dbpedia.org/ontology/deathDate
+202    7            0.000062     0.01       % http://dbpedia.org/property/align
+203    7            0.000062     0.01       % http://dbpedia.org/property/extraColumn
+204    7            0.000062     0.01       % http://dbpedia.org/property/themeMusicComposer
+205    7            0.000062     0.01       % http://dbpedia.org/property/venue
+206    7            0.000062     0.01       % http://dbpedia.org/ontology/soundRecording
+207    7            0.000062     0.01       % http://dbpedia.org/property/aSide
+208    7            0.000062     0.01       % http://dbpedia.org/property/office
+209    7            0.000062     0.01       % http://dbpedia.org/ontology/leaderFunction
+210    7            0.000062     0.01       % http://dbpedia.org/ontology/purpose
+211    7            0.000062     0.01       % http://dbpedia.org/property/after
+212    7            0.000062     0.01       % http://dbpedia.org/property/mapType
+213    7            0.000062     0.01       % http://dbpedia.org/property/cut
+214    6            0.000053     0.01       % http://dbpedia.org/ontology/country
+215    6            0.000053     0.01       % http://dbpedia.org/ontology/budget
+216    6            0.000053     0.01       % http://dbpedia.org/ontology/nationality
+217    6            0.000053     0.01       % http://dbpedia.org/ontology/alternativeName
+218    6            0.000053     0.01       % http://dbpedia.org/property/totalLength
+219    6            0.000053     0.01       % http://dbpedia.org/property/noshipments
+220    6            0.000053     0.01       % http://dbpedia.org/property/alt
+221    6            0.000053     0.01       % http://dbpedia.org/ontology/termPeriod
+222    6            0.000053     0.01       % http://dbpedia.org/property/termStart
+223    6            0.000053     0.01       % http://dbpedia.org/property/affiliations
+224    6            0.000053     0.01       % http://dbpedia.org/property/leaderTitle
+225    6            0.000053     0.01       % http://dbpedia.org/property/locationCity
+226    6            0.000053     0.01       % http://dbpedia.org/ontology/location
+227    6            0.000053     0.01       % http://dbpedia.org/property/notableworks
+228    6            0.000053     0.01       % http://dbpedia.org/property/totalWidth
+229    6            0.000053     0.01       % http://dbpedia.org/property/instruments
+230    6            0.000053     0.01       % http://dbpedia.org/property/originalOwner
+231    5            0.000044     0.00       % http://dbpedia.org/property/platforms
+232    5            0.000044     0.00       % http://dbpedia.org/property/volumenumber
+233    5            0.000044     0.00       % http://dbpedia.org/property/ethnicGroups
+234    5            0.000044     0.00       % http://dbpedia.org/property/lat
+235    5            0.000044     0.00       % http://dbpedia.org/property/long
+236    5            0.000044     0.00       % http://dbpedia.org/property/languages
+237    5            0.000044     0.00       % http://dbpedia.org/property/nickname
+238    5            0.000044     0.00       % http://xmlns.com/foaf/0.1/nick
+239    5            0.000044     0.00       % http://dbpedia.org/property/relatives
+240    5            0.000044     0.00       % http://dbpedia.org/property/quote
+241    5            0.000044     0.00       % http://dbpedia.org/property/refname
+242    5            0.000044     0.00       % http://dbpedia.org/property/pos
+243    5            0.000044     0.00       % http://dbpedia.org/property/format
+244    5            0.000044     0.00       % http://dbpedia.org/property/birthName
+245    5            0.000044     0.00       % http://dbpedia.org/property/termEnd
+246    5            0.000044     0.00       % http://dbpedia.org/ontology/affiliation
+247    5            0.000044     0.00       % http://dbpedia.org/property/landscape
+248    5            0.000044     0.00       % http://dbpedia.org/property/pastMemberOf
+249    5            0.000044     0.00       % http://dbpedia.org/property/products
+250    5            0.000044     0.00       % http://dbpedia.org/property/mapCaption
+251    5            0.000044     0.00       % http://dbpedia.org/property/units
+252    4            0.000036     0.00       % http://dbpedia.org/ontology/author
+253    4            0.000036     0.00       % http://dbpedia.org/ontology/publisher
+254    4            0.000036     0.00       % http://dbpedia.org/property/author
+255    4            0.000036     0.00       % http://dbpedia.org/property/bot
+256    4            0.000036     0.00       % http://dbpedia.org/ontology/related
+257    4            0.000036     0.00       % http://dbpedia.org/ontology/voice
+258    4            0.000036     0.00       % http://dbpedia.org/property/voice
+259    4            0.000036     0.00       % http://dbpedia.org/property/species
+260    4            0.000036     0.00       % http://dbpedia.org/property/reason
+261    4            0.000036     0.00       % http://dbpedia.org/property/significantOther
+262    4            0.000036     0.00       % http://dbpedia.org/ontology/lastAppearance
+263    4            0.000036     0.00       % http://dbpedia.org/property/footer
+264    4            0.000036     0.00       % http://dbpedia.org/property/headline
+265    4            0.000036     0.00       % http://dbpedia.org/property/certmonth
+266    4            0.000036     0.00       % http://dbpedia.org/ontology/musicType
+267    4            0.000036     0.00       % http://dbpedia.org/property/lyricist
+268    4            0.000036     0.00       % http://dbpedia.org/property/productionCompanies
+269    4            0.000036     0.00       % http://xmlns.com/foaf/0.1/givenName
+270    4            0.000036     0.00       % http://dbpedia.org/property/subject
+271    4            0.000036     0.00       % http://dbpedia.org/ontology/computingPlatform
+272    4            0.000036     0.00       % http://dbpedia.org/property/anniversaries
+273    4            0.000036     0.00       % http://dbpedia.org/property/carats
+274    4            0.000036     0.00       % http://dbpedia.org/property/cutter
+275    4            0.000036     0.00       % http://dbpedia.org/property/found
+276    3            0.000027     0.00       % http://dbpedia.org/property/imagefile
+277    3            0.000027     0.00       % http://dbpedia.org/ontology/iupacName
+278    3            0.000027     0.00       % http://dbpedia.org/ontology/birthYear
+279    3            0.000027     0.00       % http://dbpedia.org/property/relatedGroups
+280    3            0.000027     0.00       % http://dbpedia.org/ontology/religion
+281    3            0.000027     0.00       % http://dbpedia.org/property/franchise
+282    3            0.000027     0.00       % http://dbpedia.org/ontology/species
+283    3            0.000027     0.00       % http://dbpedia.org/property/misc
+284    3            0.000027     0.00       % http://dbpedia.org/property/height
+285    3            0.000027     0.00       % http://dbpedia.org/property/border
+286    3            0.000027     0.00       % http://dbpedia.org/property/company
+287    3            0.000027     0.00       % http://dbpedia.org/property/number
+288    3            0.000027     0.00       % http://dbpedia.org/property/salesamount
+289    3            0.000027     0.00       % http://dbpedia.org/property/published
+290    3            0.000027     0.00       % http://dbpedia.org/property/relmonth
+291    3            0.000027     0.00       % http://dbpedia.org/ontology/successor
+292    3            0.000027     0.00       % http://dbpedia.org/property/organization
+293    3            0.000027     0.00       % http://dbpedia.org/ontology/predecessor
+294    3            0.000027     0.00       % http://dbpedia.org/ontology/party
+295    3            0.000027     0.00       % http://dbpedia.org/property/developer
+296    3            0.000027     0.00       % http://dbpedia.org/property/header
+297    3            0.000027     0.00       % http://dbpedia.org/property/equipment
+298    3            0.000027     0.00       % http://dbpedia.org/property/direction
+299    2            0.000018     0.00       % http://dbpedia.org/ontology/magazine
+300    2            0.000018     0.00       % http://dbpedia.org/ontology/numberOfVolumes
+301    2            0.000018     0.00       % http://dbpedia.org/property/magazine
+302    2            0.000018     0.00       % http://dbpedia.org/property/volumes
+303    2            0.000018     0.00       % http://dbpedia.org/property/c
+304    2            0.000018     0.00       % http://dbpedia.org/property/year
+305    2            0.000018     0.00       % http://dbpedia.org/ontology/stateOfOrigin
+306    2            0.000018     0.00       % http://dbpedia.org/property/imagesize
+307    2            0.000018     0.00       % http://dbpedia.org/ontology/deathYear
+308    2            0.000018     0.00       % http://dbpedia.org/property/operator
+309    2            0.000018     0.00       % http://dbpedia.org/property/fixAttempted
+310    2            0.000018     0.00       % http://dbpedia.org/property/religions
+311    2            0.000018     0.00       % http://dbpedia.org/property/basedOn
+312    2            0.000018     0.00       % http://dbpedia.org/ontology/numberOfPages
+313    2            0.000018     0.00       % http://dbpedia.org/property/pages
+314    2            0.000018     0.00       % http://dbpedia.org/property/pubDate
+315    2            0.000018     0.00       % http://purl.org/dc/elements/1.1/publisher
+316    2            0.000018     0.00       % http://dbpedia.org/ontology/notableWork
+317    2            0.000018     0.00       % http://www.w3.org/2004/02/skos/core#exactMatch
+318    2            0.000018     0.00       % http://dbpedia.org/property/religion
+319    2            0.000018     0.00       % http://dbpedia.org/property/fullName
+320    2            0.000018     0.00       % http://dbpedia.org/property/animator
+321    2            0.000018     0.00       % http://dbpedia.org/property/editor
+322    2            0.000018     0.00       % http://dbpedia.org/property/digital
+323    2            0.000018     0.00       % http://dbpedia.org/property/imageCaption
+324    2            0.000018     0.00       % http://dbpedia.org/ontology/openingTheme
+325    2            0.000018     0.00       % http://dbpedia.org/ontology/birthName
+326    2            0.000018     0.00       % http://dbpedia.org/property/portal
+327    2            0.000018     0.00       % http://dbpedia.org/property/ep
+328    2            0.000018     0.00       % http://dbpedia.org/property/countryAdminDivisions
+329    2            0.000018     0.00       % http://dbpedia.org/property/countryAdminDivisionsTitle
+330    2            0.000018     0.00       % http://dbpedia.org/property/education
+331    2            0.000018     0.00       % http://dbpedia.org/property/deputy
+332    2            0.000018     0.00       % http://dbpedia.org/property/honorificPrefix
+333    2            0.000018     0.00       % http://dbpedia.org/property/otherparty
+334    2            0.000018     0.00       % http://dbpedia.org/property/modes
+335    2            0.000018     0.00       % http://dbpedia.org/property/content
+336    2            0.000018     0.00       % http://dbpedia.org/ontology/industry
+337    2            0.000018     0.00       % http://dbpedia.org/property/founder
+338    2            0.000018     0.00       % http://dbpedia.org/property/industry
+339    2            0.000018     0.00       % http://dbpedia.org/property/allLyrics
+340    2            0.000018     0.00       % http://dbpedia.org/property/currentMemberOf
+341    2            0.000018     0.00       % http://dbpedia.org/property/mapLabel
+342    2            0.000018     0.00       % http://dbpedia.org/property/mapSize
+343    2            0.000018     0.00       % http://dbpedia.org/ontology/keyPerson
+344    2            0.000018     0.00       % http://dbpedia.org/ontology/owner
+345    2            0.000018     0.00       % http://dbpedia.org/ontology/owningCompany
+346    2            0.000018     0.00       % http://dbpedia.org/property/keyPeople
+347    2            0.000018     0.00       % http://dbpedia.org/property/entrants
+348    2            0.000018     0.00       % http://dbpedia.org/property/next
+349    2            0.000018     0.00       % http://dbpedia.org/property/placements
+350    2            0.000018     0.00       % http://dbpedia.org/property/winner
+351    2            0.000018     0.00       % http://dbpedia.org/property/formation
+352    2            0.000018     0.00       % http://dbpedia.org/property/class
+353    2            0.000018     0.00       % http://dbpedia.org/property/formula
+354    2            0.000018     0.00       % http://dbpedia.org/property/grams
+355    2            0.000018     0.00       % http://dbpedia.org/ontology/ground
+356    2            0.000018     0.00       % http://dbpedia.org/ontology/subdivision
+357    2            0.000018     0.00       % http://dbpedia.org/property/subdivisionName
+358    2            0.000018     0.00       % http://dbpedia.org/ontology/developer
+359    2            0.000018     0.00       % http://dbpedia.org/property/subdivisionType
+360    1            0.000009     0.00       % http://dbpedia.org/property/aux1t
+361    1            0.000009     0.00       % http://dbpedia.org/property/demographic
+362    1            0.000009     0.00       % http://dbpedia.org/property/episodes
+363    1            0.000009     0.00       % http://dbpedia.org/property/isbn
+364    1            0.000009     0.00       % http://dbpedia.org/property/hp
+365    1            0.000009     0.00       % http://dbpedia.org/property/j
+366    1            0.000009     0.00       % http://dbpedia.org/property/p
+367    1            0.000009     0.00       % http://dbpedia.org/ontology/award
+368    1            0.000009     0.00       % http://dbpedia.org/property/imagecaption
+369    1            0.000009     0.00       % http://dbpedia.org/property/pin
+370    1            0.000009     0.00       % http://dbpedia.org/property/verifiedfields
+371    1            0.000009     0.00       % http://dbpedia.org/property/verifiedrevid
+372    1            0.000009     0.00       % http://dbpedia.org/property/watchedfields
+373    1            0.000009     0.00       % http://dbpedia.org/property/iupacname
+374    1            0.000009     0.00       % http://dbpedia.org/property/systematicname
+375    1            0.000009     0.00       % http://dbpedia.org/ontology/citizenship
+376    1            0.000009     0.00       % http://dbpedia.org/property/citizenship
+377    1            0.000009     0.00       % http://dbpedia.org/property/allegiance
+378    1            0.000009     0.00       % http://dbpedia.org/property/ethnicGroup
+379    1            0.000009     0.00       % http://dbpedia.org/property/relief
+380    1            0.000009     0.00       % http://dbpedia.org/ontology/totalPopulation
+381    1            0.000009     0.00       % http://dbpedia.org/property/population
+382    1            0.000009     0.00       % http://dbpedia.org/property/regions
+383    1            0.000009     0.00       % http://dbpedia.org/property/related
+384    1            0.000009     0.00       % http://dbpedia.org/property/nativeName
+385    1            0.000009     0.00       % http://dbpedia.org/property/knownFor
+386    1            0.000009     0.00       % http://dbpedia.org/property/followedBy
+387    1            0.000009     0.00       % http://dbpedia.org/property/mediaType
+388    1            0.000009     0.00       % http://dbpedia.org/property/target
+389    1            0.000009     0.00       % http://dbpedia.org/property/text
+390    1            0.000009     0.00       % http://dbpedia.org/property/setIn
+391    1            0.000009     0.00       % http://dbpedia.org/property/affiliation
+392    1            0.000009     0.00       % http://dbpedia.org/property/otherNames
+393    1            0.000009     0.00       % http://dbpedia.org/property/firstDate
+394    1            0.000009     0.00       % http://dbpedia.org/property/firstMajor
+395    1            0.000009     0.00       % http://dbpedia.org/ontology/child
+396    1            0.000009     0.00       % http://dbpedia.org/property/notableWorks
+397    1            0.000009     0.00       % http://dbpedia.org/ontology/spouse
+398    1            0.000009     0.00       % http://dbpedia.org/property/colorProcess
+399    1            0.000009     0.00       % http://dbpedia.org/ontology/Person/height
+400    1            0.000009     0.00       % http://dbpedia.org/ontology/height
+401    1            0.000009     0.00       % http://dbpedia.org/property/bestwinyear
+402    1            0.000009     0.00       % http://dbpedia.org/property/firstproshowyear
+403    1            0.000009     0.00       % http://dbpedia.org/property/rev2score
+404    1            0.000009     0.00       % http://dbpedia.org/property/rev3score
+405    1            0.000009     0.00       % http://dbpedia.org/property/rev4score
+406    1            0.000009     0.00       % http://dbpedia.org/property/rev7score
+407    1            0.000009     0.00       % http://dbpedia.org/ontology/publicationDate
+408    1            0.000009     0.00       % http://dbpedia.org/property/nocert
+409    1            0.000009     0.00       % http://dbpedia.org/property/form
+410    1            0.000009     0.00       % http://dbpedia.org/property/written
+411    1            0.000009     0.00       % http://dbpedia.org/property/opentheme
+412    1            0.000009     0.00       % http://dbpedia.org/ontology/endingTheme
+413    1            0.000009     0.00       % http://dbpedia.org/property/accessdate
+414    1            0.000009     0.00       % http://dbpedia.org/property/alsoKnownAs
+415    1            0.000009     0.00       % http://dbpedia.org/property/auto
+416    1            0.000009     0.00       % http://dbpedia.org/ontology/abbreviation
+417    1            0.000009     0.00       % http://dbpedia.org/property/abbreviation
+418    1            0.000009     0.00       % http://dbpedia.org/property/locationCountry
+419    1            0.000009     0.00       % http://dbpedia.org/property/logo
+420    1            0.000009     0.00       % http://dbpedia.org/property/logoCaption
+421    1            0.000009     0.00       % http://dbpedia.org/property/about
+422    1            0.000009     0.00       % http://dbpedia.org/property/by
+423    1            0.000009     0.00       % http://dbpedia.org/property/onlinebooks
+424    1            0.000009     0.00       % http://dbpedia.org/property/wikititle
+425    1            0.000009     0.00       % http://dbpedia.org/property/imageMapAlt
+426    1            0.000009     0.00       % http://dbpedia.org/property/imageMapCaption
+427    1            0.000009     0.00       % http://dbpedia.org/property/mapImage
+428    1            0.000009     0.00       % http://dbpedia.org/property/convictionStatus
+429    1            0.000009     0.00       % http://dbpedia.org/property/criminalCharge
+430    1            0.000009     0.00       % http://dbpedia.org/property/linkCanada
+431    1            0.000009     0.00       % http://dbpedia.org/property/noredlinks
+432    1            0.000009     0.00       % http://dbpedia.org/property/prefix
+433    1            0.000009     0.00       % http://dbpedia.org/property/states
+434    1            0.000009     0.00       % http://dbpedia.org/ontology/almaMater
+435    1            0.000009     0.00       % http://dbpedia.org/ontology/education
+436    1            0.000009     0.00       % http://dbpedia.org/property/almaMater
+437    1            0.000009     0.00       % http://dbpedia.org/ontology/person
+438    1            0.000009     0.00       % http://dbpedia.org/property/party
+439    1            0.000009     0.00       % http://dbpedia.org/property/status
+440    1            0.000009     0.00       % http://dbpedia.org/ontology/narrator
+441    1            0.000009     0.00       % http://dbpedia.org/property/narrator
+442    1            0.000009     0.00       % http://dbpedia.org/ontology/profession
+443    1            0.000009     0.00       % http://dbpedia.org/property/birthname
+444    1            0.000009     0.00       % http://dbpedia.org/property/constituency
+445    1            0.000009     0.00       % http://dbpedia.org/property/governor
+446    1            0.000009     0.00       % http://dbpedia.org/property/honorificSuffix
+447    1            0.000009     0.00       % http://dbpedia.org/property/order
+448    1            0.000009     0.00       % http://dbpedia.org/property/profession
+449    1            0.000009     0.00       % http://dbpedia.org/property/mostNominations
+450    1            0.000009     0.00       % http://dbpedia.org/property/contentcss
+451    1            0.000009     0.00       % http://dbpedia.org/property/headercss
+452    1            0.000009     0.00       % http://dbpedia.org/property/mostWins
+453    1            0.000009     0.00       % http://dbpedia.org/property/hqLocation
+454    1            0.000009     0.00       % http://dbpedia.org/property/captionAlign
+455    1            0.000009     0.00       % http://dbpedia.org/property/headerAlign
+456    1            0.000009     0.00       % http://dbpedia.org/ontology/league
+457    1            0.000009     0.00       % http://dbpedia.org/property/mbid
+458    1            0.000009     0.00       % http://dbpedia.org/property/1a
+459    1            0.000009     0.00       % http://dbpedia.org/property/1p
+460    1            0.000009     0.00       % http://dbpedia.org/property/1y
+461    1            0.000009     0.00       % http://dbpedia.org/property/2a
+462    1            0.000009     0.00       % http://dbpedia.org/property/2p
+463    1            0.000009     0.00       % http://dbpedia.org/property/2y
+464    1            0.000009     0.00       % http://dbpedia.org/property/issue
+465    1            0.000009     0.00       % http://dbpedia.org/property/page
+466    1            0.000009     0.00       % http://dbpedia.org/ontology/service
+467    1            0.000009     0.00       % http://dbpedia.org/property/aux
+468    1            0.000009     0.00       % http://dbpedia.org/property/shipNamesake
+469    1            0.000009     0.00       % http://dbpedia.org/ontology/foundingYear
+470    1            0.000009     0.00       % http://dbpedia.org/ontology/locationCity
+471    1            0.000009     0.00       % http://dbpedia.org/property/hqLocationCity
+472    1            0.000009     0.00       % http://dbpedia.org/property/imageAlt
+473    1            0.000009     0.00       % http://dbpedia.org/property/nationalcompetition
+474    1            0.000009     0.00       % http://dbpedia.org/property/colwidth
+475    1            0.000009     0.00       % http://dbpedia.org/property/award1Label
+476    1            0.000009     0.00       % http://dbpedia.org/property/represented
+477    1            0.000009     0.00       % http://dbpedia.org/property/returns
+478    1            0.000009     0.00       % http://dbpedia.org/property/acts
+479    1            0.000009     0.00       % http://dbpedia.org/property/broadcaster
+480    1            0.000009     0.00       % http://dbpedia.org/property/personality
+481    1            0.000009     0.00       % http://dbpedia.org/property/photo
+482    1            0.000009     0.00       % http://dbpedia.org/property/photogenic
+483    1            0.000009     0.00       % http://dbpedia.org/property/presenters
+484    1            0.000009     0.00       % http://dbpedia.org/property/birefringence
+485    1            0.000009     0.00       % http://dbpedia.org/property/boxbgcolor
+486    1            0.000009     0.00       % http://dbpedia.org/property/boxtextcolor
+487    1            0.000009     0.00       % http://dbpedia.org/property/category
+488    1            0.000009     0.00       % http://dbpedia.org/property/cleavage
+489    1            0.000009     0.00       % http://dbpedia.org/property/density
+490    1            0.000009     0.00       % http://dbpedia.org/property/diaphaneity
+491    1            0.000009     0.00       % http://dbpedia.org/property/dispersion
+492    1            0.000009     0.00       % http://dbpedia.org/property/fracture
+493    1            0.000009     0.00       % http://dbpedia.org/property/habit
+494    1            0.000009     0.00       % http://dbpedia.org/property/luster
+495    1            0.000009     0.00       % http://dbpedia.org/property/melt
+496    1            0.000009     0.00       % http://dbpedia.org/property/mohs
+497    1            0.000009     0.00       % http://dbpedia.org/property/opticalprop
+498    1            0.000009     0.00       % http://dbpedia.org/property/pleochroism
+499    1            0.000009     0.00       % http://dbpedia.org/property/polish
+500    1            0.000009     0.00       % http://dbpedia.org/property/refractive
+501    1            0.000009     0.00       % http://dbpedia.org/property/streak
+502    1            0.000009     0.00       % http://dbpedia.org/property/strunz
+503    1            0.000009     0.00       % http://dbpedia.org/property/system
+504    1            0.000009     0.00       % http://dbpedia.org/property/twinning
+505    1            0.000009     0.00       % http://dbpedia.org/property/dimensions
+506    1            0.000009     0.00       % http://dbpedia.org/property/salign
+507    1            0.000009     0.00       % http://dbpedia.org/ontology/wikiPageInterLanguageLink
+508    1            0.000009     0.00       % http://dbpedia.org/property/average
+509    1            0.000009     0.00       % http://dbpedia.org/property/consensus
+510    1            0.000009     0.00       % http://dbpedia.org/property/count
+511    1            0.000009     0.00       % http://dbpedia.org/property/ref
+512    1            0.000009     0.00       % http://dbpedia.org/property/score
+513    1            0.000009     0.00       % http://dbpedia.org/property/allMusic
+514    1            0.000009     0.00       % http://dbpedia.org/property/allWriting
+515    1            0.000009     0.00       % http://dbpedia.org/ontology/gameEngine
+516    1            0.000009     0.00       % http://dbpedia.org/property/engine
+517    1            0.000009     0.00       % http://dbpedia.org/ontology/elevation
+518    1            0.000009     0.00       % http://dbpedia.org/ontology/timeZone
+519    1            0.000009     0.00       % http://dbpedia.org/ontology/utcOffset
+520    1            0.000009     0.00       % http://dbpedia.org/property/blankInfoSec
+521    1            0.000009     0.00       % http://dbpedia.org/property/blankNameSec
+522    1            0.000009     0.00       % http://dbpedia.org/property/elevationM
+523    1            0.000009     0.00       % http://dbpedia.org/property/populationAsOf
+524    1            0.000009     0.00       % http://dbpedia.org/property/populationBlank1Title
+525    1            0.000009     0.00       % http://dbpedia.org/property/populationDensityKm
+526    1            0.000009     0.00       % http://dbpedia.org/property/pushpinLabelPosition
+527    1            0.000009     0.00       % http://dbpedia.org/property/pushpinMap
+528    1            0.000009     0.00       % http://dbpedia.org/property/pushpinMapCaption
+529    1            0.000009     0.00       % http://dbpedia.org/property/pushpinMapsize
+530    1            0.000009     0.00       % http://dbpedia.org/property/settlementType
+531    1            0.000009     0.00       % http://dbpedia.org/property/timezone
+532    1            0.000009     0.00       % http://dbpedia.org/property/utcOffset
+------------------------------------------------------------------------------------------------------------------------
+总计: 112646 个谓词实例
+不同的谓词类型数量: 532
+========================================================================================================================
+
+三、relation.json - 所有关系(Relation)统计
+========================================================================================================================
+排名     出现次数         频率           百分比          关系名称
+------------------------------------------------------------------------------------------------------------------------
+1      1672         0.175538     17.55      % isCommonlyMadeOf
+2      1307         0.137218     13.72      % originatedIn
+3      1152         0.120945     12.09      % hasPart
+4      1121         0.117690     11.77      % isPopularAt
+5      795          0.083465     8.35       % isCharacterizedBy
+6      582          0.061102     6.11       % hasStyle
+7      434          0.045564     4.56       % usesTechnique
+8      372          0.039055     3.91       % designs
+9      351          0.036850     3.69       % inspiredBy
+10     291          0.030551     3.06       % pairWith
+11     276          0.028976     2.90       % influencedBy
+12     250          0.026247     2.62       % hasSilhouetteCommonly
+13     245          0.025722     2.57       % creativeDirectorOf
+14     189          0.019843     1.98       % followsPrinciple
+15     161          0.016903     1.69       % happenIn
+16     149          0.015643     1.56       % sameAs
+17     143          0.015013     1.50       % isAssociatedWith
+18     25           0.002625     0.26       % useTechnique
+19     4            0.000420     0.04       % locatedIn
+20     3            0.000315     0.03       % has brand
+21     1            0.000105     0.01       % publisherOf
+22     1            0.000105     0.01       % founderOf
+23     1            0.000105     0.01       % isA
+------------------------------------------------------------------------------------------------------------------------
+总计: 9525 个关系实例
+不同的关系类型数量: 23
+========================================================================================================================
+
+四、潜在关系映射
+========================================================================================================================
+基于名称匹配找到的映射:
+------------------------------------------------------------------------------------------------------------------------
+
+关系: 'sameAs'
+  在relation.json中出现: 149 次
+  可能对应的URI:
+    - http://schema.org/sameAs (出现 17 次)
+
+========================================================================================================================
+
+五、Top 10 最常见关系对比
+========================================================================================================================
+
+data.json - Top 10 谓词:
+------------------------------------------------------------------------------------------------------------------------
+1. http://www.w3.org/2002/07/owl#sameAs
+   出现次数: 45426, 占比: 40.33%
+
+2. http://dbpedia.org/ontology/wikiPageWikiLink
+   出现次数: 27963, 占比: 24.82%
+
+3. http://www.w3.org/2000/01/rdf-schema#label
+   出现次数: 15062, 占比: 13.37%
+
+4. http://dbpedia.org/property/wikiPageUsesTemplate
+   出现次数: 4855, 占比: 4.31%
+
+5. http://purl.org/dc/terms/subject
+   出现次数: 2571, 占比: 2.28%
+
+6. http://dbpedia.org/ontology/description
+   出现次数: 2279, 占比: 2.02%
+
+7. http://www.w3.org/1999/02/22-rdf-syntax-ns#type
+   出现次数: 1739, 占比: 1.54%
+
+8. http://dbpedia.org/ontology/wikiPageExternalLink
+   出现次数: 1262, 占比: 1.12%
+
+9. http://dbpedia.org/ontology/wikiPageRedirects
+   出现次数: 904, 占比: 0.80%
+
+10. http://xmlns.com/foaf/0.1/depiction
+   出现次数: 464, 占比: 0.41%
+
+
+relation.json - Top 10 关系:
+------------------------------------------------------------------------------------------------------------------------
+1. isCommonlyMadeOf
+   出现次数: 1672, 占比: 17.55%
+
+2. originatedIn
+   出现次数: 1307, 占比: 13.72%
+
+3. hasPart
+   出现次数: 1152, 占比: 12.09%
+
+4. isPopularAt
+   出现次数: 1121, 占比: 11.77%
+
+5. isCharacterizedBy
+   出现次数: 795, 占比: 8.35%
+
+6. hasStyle
+   出现次数: 582, 占比: 6.11%
+
+7. usesTechnique
+   出现次数: 434, 占比: 4.56%
+
+8. designs
+   出现次数: 372, 占比: 3.91%
+
+9. inspiredBy
+   出现次数: 351, 占比: 3.69%
+
+10. pairWith
+   出现次数: 291, 占比: 3.06%
+
+========================================================================================================================
+报告结束
+========================================================================================================================
