@@ -1,4 +1,3 @@
-1. 提取 relation.json 中的 head 和 tail
-2. 与 ner 进行匹配 筛选 ner 中没有出现的节点（ner_nodes.json）
-3. ner_nodes.json 与 data.json 进行匹配 生成匹配后的节点（matched.json）
-4. 根据 matched.json 生成三元组（head-relation-tail）
+请你在scripts文件夹下编写一个python脚本，extract_node_in_relation.py这个代码，将head和tail里的字段全部统计到results文件夹下的某个json文件中去，要去重。
+
+请你在scripts文件夹下建立一个叫extract_iso_node.py的代码，通过刚刚提取的@results/unique_nodes_from_relations.json ，找出@data/ner_merged.json 里没有出现的node的字段（比较name），将其命名为iso_nodes.json，放到data文件夹下，按照ner_merged.json的格式来保存。
